@@ -16,7 +16,7 @@ local combat = require('combat')
 -- Dependency Injection ----------------------------------------
 
 logger.init({ state = GAME_STATE }) 
-inventory.init({ state = GAME_STATE }) -- This must be called before the loop starts
+inventory.init({ state = GAME_STATE, logger = logger }) 
 combat.init({ state = GAME_STATE }) 
 
 -- -----------------------------------------------------------------
